@@ -3,7 +3,7 @@ import sbt._
 
 object AppDependencies {
 
-  val bootStrapPlayVersion = "9.10.0"
+  val bootStrapPlayVersion = "10.9.0"
 
   val compile: Seq[ModuleID] = Seq(
     ws,
